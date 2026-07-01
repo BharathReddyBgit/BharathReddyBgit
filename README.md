@@ -5,6 +5,7 @@
   <a href="https://linkedin.com/in/YOUR-LINKEDIN-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:bharathreddybenigeri@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Phone-+91_8309331012-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+  <a href="https://http://portfolio-bharathreddy.netlify.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 </p>
 
 ---
@@ -17,6 +18,23 @@
 - 🧪 Completed industry simulations with **Walmart Global Tech** and **Tata**
 - 🌱 Currently strengthening skills in Software Architecture, Database Design, and Data Analytics
 - ⚡ Proficient in **Python, JavaScript, Flask, and MongoDB**
+
+---
+
+### 🎓 Education
+
+**VIT-AP University, Amaravati** — *Integrated M.Tech, Software Engineering* (2022 – 2027)
+CGPA: **8.27/10**
+Relevant Coursework: Data Structures and Algorithms, Database Management Systems, Software Engineering, Operating Systems, Computer Networks, Machine Learning
+
+**Sri Gayatri Institutions** — *Intermediate (MPC)* (2020 – 2022)
+Score: **96%**
+
+---
+
+### 🔭 Currently Working On
+
+- 🛡️ **Phishing Detection System** — 20-credit capstone project combining a Flutter mobile app, Python FastAPI backend, XGBoost-based ML engine with SHAP explainability, and a PostgreSQL data layer.
 
 ---
 
